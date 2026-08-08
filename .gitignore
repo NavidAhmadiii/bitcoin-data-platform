@@ -1,6 +1,47 @@
+# Data (never commit raw/processed data)
 data/
+
+# Python
 __pycache__/
 *.pyc
-.env
+*.pyo
+*.pyd
+.Python
+env/
 venv/
-data/
+.venv/
+.env  
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual Environment
+ENV/
+.env/bin/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Docker
+.dockerignore
+
+# Airflow (local metadata DB)
+airflow.db
+airflow-webserver.pid
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Parquet/ORC files (if somehow generated in root)
+*.parquet
+*.orc
