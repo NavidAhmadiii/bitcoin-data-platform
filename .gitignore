@@ -45,3 +45,10 @@ airflow-webserver.pid
 # Parquet/ORC files (if somehow generated in root)
 *.parquet
 *.orc
+
+# PostgreSQL
+*.dump
+*.sql.backup
+pg_*
+postmaster.pid
+/postgres_data/ 
