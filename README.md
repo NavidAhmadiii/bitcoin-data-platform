@@ -1,11 +1,50 @@
-# Bitcoin Price ETL Pipeline
+البته! این دقیقاً همون چیزی‌ست که باید در `README.md` باشه — تمیز، مختصر، و مناسب سطح جونیور:
 
-Fetches last 30 days of BTC/USD prices from CoinGecko API,  
-cleans timestamps, and saves as Parquet.
+```md
+# Bitcoin Data Platform
 
-## How to run
+A modular data pipeline that fetches Bitcoin prices, processes them, and stores in multiple formats.
 
+## ✨ Features
+- Batch ETL: API → clean → Parquet + PostgreSQL
+- Streaming simulation with Kafka
+- Orchestration via Airflow DAG
+- Basic monitoring with Prometheus
+- Modular structure with tests
+
+## 🚀 Quick Start
+
+### Setup
 ```bash
+python -m venv .env
+source .env/bin/activate      # Linux/Mac
+# .env\Scripts\activate       # Windows
 pip install -r requirements.txt
-python src/etl_pipeline.py
+```
+
+### Run ETL
+```bash
+python src/run_etl.py
+```
+
+### Run Tests
+```bash
+python -m pytest tests/
+```
+
+### Use Docker Services (optional)
+```bash
+docker-compose -f infra/docker-compose.yml up -d postgres kafka zookeeper
+```
+
+## 📂 Structure
+```
+src/etl/           # Core ETL logic
+src/streaming/     # Kafka integration
+src/monitoring/    # Metrics
+dags/              # Airflow DAGs
+infra/             # Docker configs
+queries/           # Sample SQL
+tests/             # Data quality tests
+```
 ```
