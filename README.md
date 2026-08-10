@@ -1,4 +1,4 @@
-```md
+```
 # Bitcoin Data Platform
 
 A modular data pipeline that fetches Bitcoin prices, processes them, and stores in multiple formats.
