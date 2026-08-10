@@ -44,4 +44,3 @@ infra/             # Docker configs
 queries/           # Sample SQL
 tests/             # Data quality tests
 ```
-```
